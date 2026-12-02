@@ -2,7 +2,7 @@
     <sys_app action="INSERT_OR_UPDATE">
         <active>true</active>
         <can_edit_in_studio>true</can_edit_in_studio>
-        <enforce_license>none</enforce_license>
+        <enforce_license>log</enforce_license>
         <guided_setup_guid/>
         <hide_on_ui>false</hide_on_ui>
         <ide_created/>
@@ -17,12 +17,14 @@
         <menu/>
         <name>Runbook WORK IN PROGRESS</name>
         <package_json/>
+        <package_resolver_version/>
         <private>false</private>
         <restrict_table_access>false</restrict_table_access>
         <runtime_access_tracking>permissive</runtime_access_tracking>
         <scope>x_snc_run_book</scope>
         <scoped_administration>false</scoped_administration>
         <short_description>Renders an operation runbook for an instance</short_description>
+        <sn_managed>false</sn_managed>
         <source>x_snc_run_book</source>
         <store_correlation_id/>
         <store_url/>
@@ -32,9 +34,9 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2022-11-08 13:58:56</sys_created_on>
         <sys_id>f07a2ce1db8399106a03dad1f39619d6</sys_id>
-        <sys_mod_count>8</sys_mod_count>
+        <sys_mod_count>10</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2023-08-07 20:19:56</sys_updated_on>
+        <sys_updated_on>2026-12-02 15:21:43</sys_updated_on>
         <template/>
         <trackable>true</trackable>
         <uninstall_blocked>false</uninstall_blocked>
@@ -44,10 +46,11 @@
         <version>1.4.0</version>
         <x_snc_devtools_documentation_url>https://www.wildgrube.com/servicenow-runbook</x_snc_devtools_documentation_url>
         <x_snc_devtools_maintainer>Sascha Wildgrube</x_snc_devtools_maintainer>
-        <x_snc_devtools_maintainer_email>sascha.wildgrube@servicenow.com</x_snc_devtools_maintainer_email>
+        <x_snc_devtools_maintainer_email>sascha@wildgrube.com</x_snc_devtools_maintainer_email>
         <x_snc_devtools_repo_url>https://github.com/saschawildgrube/servicenow-runbook.git</x_snc_devtools_repo_url>
         <x_snc_devtools_showstopper>false</x_snc_devtools_showstopper>
         <x_snc_devtools_showstopper_details/>
+        <x_snc_devtools_type>operations</x_snc_devtools_type>
         <x_snc_wildgrubelab_test/>
         <x_snc_wildgrubelab_test2/>
     </sys_app>

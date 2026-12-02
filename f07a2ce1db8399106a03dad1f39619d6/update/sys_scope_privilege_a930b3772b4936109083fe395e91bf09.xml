@@ -16,7 +16,7 @@
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2025-11-13 19:10:38</sys_updated_on>
         <target_name>sys_connection</target_name>
-        <target_scope display_value="Now Assist in Document Intelligence">725a3709519cf550f877149997a6e6b9</target_scope>
+        <target_scope display_value="Content Understanding">725a3709519cf550f877149997a6e6b9</target_scope>
         <target_type>sys_db_object</target_type>
     </sys_scope_privilege>
 </record_update>
